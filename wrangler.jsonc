@@ -1,0 +1,11 @@
+// Cloudflare Workers config: serves the static site in ./public on milos.gavrilovic.rs.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "milos-web",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    // Show public/404.html for unknown paths.
+    "not_found_handling": "404-page"
+  }
+}
