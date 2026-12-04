@@ -3,6 +3,10 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "milos-web",
   "compatibility_date": "2026-11-01",
+  // Serve only on the custom domains: wrangler deploy would otherwise re-enable
+  // the *.workers.dev and preview URLs, which bypass the zone's security rules.
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./public",
     // Show public/404.html for unknown paths.
